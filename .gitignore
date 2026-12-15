@@ -1,0 +1,16 @@
+# regenerated from the roll number by gen_log.py / gen_image.py (the grader does the same)
+log.txt
+image.raw
+*.raw
+# build outputs / runtime files
+cloud_edge/blur_omp
+cloud_edge/blur_omp.exe
+gpu/naive
+gpu/optimized
+gpu/async
+*.nsys-rep
+election/*.lock
+mapreduce/work1/
+mapreduce/work2/
+mapreduce/*.log
+__pycache__/

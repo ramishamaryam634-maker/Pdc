@@ -1,0 +1,10 @@
+{
+  "label": "cloud",
+  "host": "1b1b2521509d",
+  "os": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "logical_cpus": 4,
+  "compute_s_1_thread": 0.5839,
+  "compute_s_all_threads": 0.2963,
+  "checksum": 2121960505
+}

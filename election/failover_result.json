@@ -1,0 +1,30 @@
+{
+  "initial_leader": 4,
+  "kills": [
+    {
+      "killed": 4,
+      "survivors": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "new_leader": 3,
+      "highest_alive": 3,
+      "seconds_to_new_leader": 5.51,
+      "pass": true
+    },
+    {
+      "killed": 3,
+      "survivors": [
+        0,
+        1,
+        2
+      ],
+      "new_leader": 2,
+      "highest_alive": 2,
+      "seconds_to_new_leader": 6.23,
+      "pass": true
+    }
+  ]
+}

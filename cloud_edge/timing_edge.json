@@ -1,0 +1,10 @@
+{
+  "label": "edge",
+  "host": "NULL-VOID",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-1235U",
+  "logical_cpus": 12,
+  "compute_s_1_thread": 0.355,
+  "compute_s_all_threads": 0.063,
+  "checksum": 2121960505
+}

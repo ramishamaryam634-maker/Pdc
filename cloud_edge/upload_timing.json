@@ -1,0 +1,9 @@
+{
+  "target": "kaggle",
+  "method": "Kaggle dataset upload over HTTPS (kaggle CLI)",
+  "dataset": "shahmeerali01/pdc-a234-img-sp23-bcs-077",
+  "bytes": 16777216,
+  "upload_s_best": 193.93,
+  "upload_s_mean": 238.91,
+  "mb_per_s": 0.09
+}

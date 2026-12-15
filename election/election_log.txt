@@ -1,0 +1,183 @@
+07:59:26.078  node0  UP on port 9000 (pid 20476)
+07:59:26.405  node1  UP on port 9001 (pid 3160)
+07:59:26.581  node0  START ELECTION (node started)
+07:59:26.581  node0  send ELECTION to node1
+07:59:26.611  node1  recv ELECTION from node0 -> reply OK
+07:59:26.611  node1  START ELECTION (ELECTION from node0)
+07:59:26.612  node0  recv OK from node1
+07:59:26.612  node0  send ELECTION to node2
+07:59:26.612  node1  send ELECTION to node2
+07:59:26.716  node2  UP on port 9002 (pid 6340)
+07:59:27.029  node3  UP on port 9003 (pid 1732)
+07:59:27.137  node2  recv ELECTION from node0 -> reply OK
+07:59:27.139  node2  recv ELECTION from node1 -> reply OK
+07:59:27.141  node0  recv OK from node2
+07:59:27.141  node0  send ELECTION to node3
+07:59:27.143  node1  recv OK from node2
+07:59:27.143  node1  send ELECTION to node3
+07:59:27.146  node3  recv ELECTION from node1 -> reply OK
+07:59:27.140  node2  START ELECTION (ELECTION from node0)
+07:59:27.147  node2  send ELECTION to node3
+07:59:27.147  node3  START ELECTION (ELECTION from node1)
+07:59:27.148  node3  send ELECTION to node4
+07:59:27.152  node3  recv ELECTION from node2 -> reply OK
+07:59:27.148  node1  recv OK from node3
+07:59:27.153  node1  send ELECTION to node4
+07:59:27.154  node2  recv OK from node3
+07:59:27.154  node2  send ELECTION to node4
+07:59:27.168  node3  recv ELECTION from node0 -> reply OK
+07:59:27.169  node0  recv OK from node3
+07:59:27.169  node0  send ELECTION to node4
+07:59:27.340  node4  UP on port 9004 (pid 10164)
+07:59:27.666  node4  recv ELECTION from node3 -> reply OK
+07:59:27.667  node4  recv ELECTION from node1 -> reply OK
+07:59:27.669  node3  recv OK from node4
+07:59:27.671  node1  recv OK from node4
+07:59:27.668  node4  START ELECTION (ELECTION from node3)
+07:59:27.676  node4  *** I am the LEADER (node4) -> send COORDINATOR to all
+07:59:27.676  node4  send COORDINATOR to node0
+07:59:27.678  node4  recv ELECTION from node2 -> reply OK
+07:59:27.679  node4  START ELECTION (ELECTION from node2)
+07:59:27.680  node4  *** I am the LEADER (node4) -> send COORDINATOR to all
+07:59:27.680  node4  send COORDINATOR to node0
+07:59:27.684  node0  recv COORDINATOR from node4 -> leader is node4
+07:59:27.684  node0  recv COORDINATOR from node4 -> leader is node4
+07:59:27.680  node2  recv OK from node4
+07:59:27.684  node4  send COORDINATOR to node1
+07:59:27.685  node4  send COORDINATOR to node1
+07:59:27.692  node1  recv COORDINATOR from node4 -> leader is node4
+07:59:27.692  node4  send COORDINATOR to node2
+07:59:27.692  node1  recv COORDINATOR from node4 -> leader is node4
+07:59:27.693  node4  send COORDINATOR to node2
+07:59:27.694  node2  recv COORDINATOR from node4 -> leader is node4
+07:59:27.695  node2  recv COORDINATOR from node4 -> leader is node4
+07:59:27.693  node4  recv ELECTION from node0 -> reply OK
+07:59:27.694  node4  send COORDINATOR to node3
+07:59:27.701  node0  recv OK from node4
+07:59:27.695  node4  send COORDINATOR to node3
+07:59:27.700  node4  START ELECTION (ELECTION from node0)
+07:59:27.702  node3  recv COORDINATOR from node4 -> leader is node4
+07:59:27.702  node3  recv COORDINATOR from node4 -> leader is node4
+07:59:27.702  node4  *** I am the LEADER (node4) -> send COORDINATOR to all
+07:59:27.707  node4  send COORDINATOR to node0
+07:59:27.709  node0  recv COORDINATOR from node4 -> leader is node4
+07:59:27.709  node4  send COORDINATOR to node1
+07:59:27.710  node1  recv COORDINATOR from node4 -> leader is node4
+07:59:27.711  node4  send COORDINATOR to node2
+07:59:27.712  node2  recv COORDINATOR from node4 -> leader is node4
+07:59:27.713  node4  send COORDINATOR to node3
+07:59:27.714  node3  recv COORDINATOR from node4 -> leader is node4
+07:59:27.842  node4  START ELECTION (node started)
+07:59:27.843  node4  *** I am the LEADER (node4) -> send COORDINATOR to all
+07:59:27.844  node4  send COORDINATOR to node0
+07:59:27.847  node0  recv COORDINATOR from node4 -> leader is node4
+07:59:27.849  node4  send COORDINATOR to node1
+07:59:27.851  node1  recv COORDINATOR from node4 -> leader is node4
+07:59:27.852  node4  send COORDINATOR to node2
+07:59:27.854  node2  recv COORDINATOR from node4 -> leader is node4
+07:59:27.855  node4  send COORDINATOR to node3
+07:59:27.856  node3  recv COORDINATOR from node4 -> leader is node4
+07:59:29.563  TEST   cluster of 5 nodes converged: leader = node4 (pids [20476, 3160, 6340, 1732, 10164])
+07:59:32.588  TEST   KILLING leader node4 (pid 10164) with SIGKILL/TerminateProcess
+07:59:33.455  node0  missed heartbeat 1/3 from leader node4
+07:59:33.822  node1  missed heartbeat 1/3 from leader node4
+07:59:34.048  node2  missed heartbeat 1/3 from leader node4
+07:59:34.387  node3  missed heartbeat 1/3 from leader node4
+07:59:35.268  node0  missed heartbeat 2/3 from leader node4
+07:59:35.636  node1  missed heartbeat 2/3 from leader node4
+07:59:35.860  node2  missed heartbeat 2/3 from leader node4
+07:59:36.196  node3  missed heartbeat 2/3 from leader node4
+07:59:37.076  node0  missed heartbeat 3/3 from leader node4
+07:59:37.077  node0  LEADER node4 DETECTED AS FAILED
+07:59:37.080  node0  START ELECTION (leader node4 failed)
+07:59:37.081  node0  send ELECTION to node1
+07:59:37.092  node1  recv ELECTION from node0 -> reply OK
+07:59:37.094  node1  START ELECTION (ELECTION from node0)
+07:59:37.095  node1  send ELECTION to node2
+07:59:37.095  node0  recv OK from node1
+07:59:37.101  node0  send ELECTION to node2
+07:59:37.108  node2  recv ELECTION from node1 -> reply OK
+07:59:37.110  node2  START ELECTION (ELECTION from node1)
+07:59:37.111  node2  send ELECTION to node3
+07:59:37.111  node1  recv OK from node2
+07:59:37.111  node1  send ELECTION to node3
+07:59:37.113  node3  recv ELECTION from node2 -> reply OK
+07:59:37.115  node3  recv ELECTION from node1 -> reply OK
+07:59:37.115  node3  START ELECTION (ELECTION from node2)
+07:59:37.116  node3  send ELECTION to node4
+07:59:37.116  node1  recv OK from node3
+07:59:37.117  node1  send ELECTION to node4
+07:59:37.116  node2  recv OK from node3
+07:59:37.122  node2  send ELECTION to node4
+07:59:37.124  node2  recv ELECTION from node0 -> reply OK
+07:59:37.125  node0  recv OK from node2
+07:59:37.125  node0  send ELECTION to node3
+07:59:37.141  node3  recv ELECTION from node0 -> reply OK
+07:59:37.143  node0  recv OK from node3
+07:59:37.143  node0  send ELECTION to node4
+07:59:37.444  node1  missed heartbeat 3/3 from leader node4
+07:59:37.445  node1  LEADER node4 DETECTED AS FAILED
+07:59:37.668  node2  missed heartbeat 3/3 from leader node4
+07:59:37.669  node2  LEADER node4 DETECTED AS FAILED
+07:59:37.924  node3  no answer from node4 (unreachable)
+07:59:37.925  node3  *** I am the LEADER (node3) -> send COORDINATOR to all
+07:59:37.924  node2  no answer from node4 (unreachable)
+07:59:37.926  node3  send COORDINATOR to node0
+07:59:37.929  node0  recv COORDINATOR from node3 -> leader is node3
+07:59:37.930  node3  send COORDINATOR to node1
+07:59:37.923  node1  no answer from node4 (unreachable)
+07:59:37.932  node1  recv COORDINATOR from node3 -> leader is node3
+07:59:37.938  node3  send COORDINATOR to node2
+07:59:37.940  node2  recv COORDINATOR from node3 -> leader is node3
+07:59:37.941  node3  send COORDINATOR to node4
+07:59:37.955  node0  no answer from node4 (unreachable)
+07:59:38.100  TEST   all survivors ['node0', 'node1', 'node2', 'node3'] agree: NEW LEADER = node3 5.51s after the kill  [PASS: highest alive = node3, limit 10 s]
+07:59:38.754  node3  node4 unreachable (COORDINATOR not delivered)
+07:59:41.101  TEST   KILLING leader node3 (pid 1732) with SIGKILL/TerminateProcess
+07:59:41.939  node0  missed heartbeat 1/3 from leader node3
+07:59:42.322  node1  missed heartbeat 1/3 from leader node3
+07:59:42.485  node2  missed heartbeat 1/3 from leader node3
+07:59:43.752  node0  missed heartbeat 2/3 from leader node3
+07:59:44.137  node1  missed heartbeat 2/3 from leader node3
+07:59:44.297  node2  missed heartbeat 2/3 from leader node3
+07:59:45.563  node0  missed heartbeat 3/3 from leader node3
+07:59:45.564  node0  LEADER node3 DETECTED AS FAILED
+07:59:45.565  node0  START ELECTION (leader node3 failed)
+07:59:45.566  node0  send ELECTION to node1
+07:59:45.569  node1  recv ELECTION from node0 -> reply OK
+07:59:45.570  node1  START ELECTION (ELECTION from node0)
+07:59:45.571  node1  send ELECTION to node2
+07:59:45.571  node0  recv OK from node1
+07:59:45.572  node0  send ELECTION to node2
+07:59:45.573  node2  recv ELECTION from node1 -> reply OK
+07:59:45.574  node2  recv ELECTION from node0 -> reply OK
+07:59:45.575  node1  recv OK from node2
+07:59:45.575  node1  send ELECTION to node3
+07:59:45.574  node2  START ELECTION (ELECTION from node1)
+07:59:45.576  node0  recv OK from node2
+07:59:45.576  node0  send ELECTION to node3
+07:59:45.576  node2  send ELECTION to node3
+07:59:45.946  node1  missed heartbeat 3/3 from leader node3
+07:59:45.948  node1  LEADER node3 DETECTED AS FAILED
+07:59:46.105  node2  missed heartbeat 3/3 from leader node3
+07:59:46.106  node2  LEADER node3 DETECTED AS FAILED
+07:59:46.375  node1  no answer from node3 (unreachable)
+07:59:46.375  node0  no answer from node3 (unreachable)
+07:59:46.375  node0  send ELECTION to node4
+07:59:46.375  node1  send ELECTION to node4
+07:59:46.391  node2  no answer from node3 (unreachable)
+07:59:46.392  node2  send ELECTION to node4
+07:59:47.187  node1  no answer from node4 (unreachable)
+07:59:47.187  node0  no answer from node4 (unreachable)
+07:59:47.203  node2  no answer from node4 (unreachable)
+07:59:47.203  node2  *** I am the LEADER (node2) -> send COORDINATOR to all
+07:59:47.204  node2  send COORDINATOR to node0
+07:59:47.204  node0  recv COORDINATOR from node2 -> leader is node2
+07:59:47.205  node2  send COORDINATOR to node1
+07:59:47.206  node1  recv COORDINATOR from node2 -> leader is node2
+07:59:47.207  node2  send COORDINATOR to node3
+07:59:47.332  TEST   all survivors ['node0', 'node1', 'node2'] agree: NEW LEADER = node2 6.23s after the kill  [PASS: highest alive = node2, limit 10 s]
+07:59:48.015  node2  node3 unreachable (COORDINATOR not delivered)
+07:59:48.016  node2  send COORDINATOR to node4
+07:59:48.825  node2  node4 unreachable (COORDINATOR not delivered)
+07:59:50.350  TEST   test finished, remaining nodes stopped
